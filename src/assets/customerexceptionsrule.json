@@ -1,0 +1,1757 @@
+[
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSSHAHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "BRSECFSBLUHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNE097HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AESECFSLINHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNE301HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "BRSECFSSTEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNE256HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "BRSECFSCAJHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSMERHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSECFSADEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSLVTHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AESECFSFZEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CASECFSTRHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSWUXHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSECFSPERHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSSHBHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSBUSHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSWUHHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSEEEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSFOXHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSMEDHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "EGSCHNEI87HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "EGSECFSCAIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDPTSCHNE8HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSLOWHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSPARHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "HKSECFSHKHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSSSTHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CRSECFSSJHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "COSEBOGCFSHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "JPSECFSFJHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "NZSECFSAUHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "MXSECFSTEPHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "SASECFSSAUHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "KRSECFSIKHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "KESCHNE503HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "THSECFSSTLHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "MXSECFSMEXHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "TWSECFSTAIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "PESECFSLIMHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "JPSECFSOSHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSSMYHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "SGSECFSASIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "MXSECFSMANHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNMECHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSSHPHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "COSECFSCOLHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSCRAHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "COSECFSBOGHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "ARSECFSFLHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE5HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSFAIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "EGSCHNE479HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSMECHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSWCHHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDPTSCHN03HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE002HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDPTSCHN04HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSCSCHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSCMOHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "ZASCHNE376HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE005HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE752HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "DZSECFSALGHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSEINFRA1HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "MXSECFSAPOHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "NGSECFSOGHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "ILSECFSISHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSSWIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSWINHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE112HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNEIDHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSWDRHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSAUTHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNE773HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "VNSCHNE037HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "PHSECFSSCHHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "MYSECFSMYHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNE109HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CLSCHNE498HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE314HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSINDHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSECFSATHHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSXIMHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AESCHNEIDEIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "ARSCHNE093HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNELECIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "BRSCELECIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CASCHNEID1HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CLSCHNE498IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSBLVIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSCHNEMVHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSECFSINDIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSEAVXIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "COSCHNEIDEIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "EGSCHNE085HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDTCTRICFAIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDSCHINDOIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDSCHNEINDIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE569IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE314IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "MXSCHELHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "NZSCHNEILTHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "SASCHNE149HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNE076IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNECBIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNEHOUHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "VNSCHNE036HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "VNSCHNEIHNHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "ZASCHNEI45HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "KRDCQUSCIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNE109IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNE366HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE185IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNHOPVDR",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USCHINODI0HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSSPAIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "EGSCHNEI85HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CLSCHNELECIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNHENANGUAHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSHANNSECHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNXINYAELEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNJIANKELEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "ECSCHNELECHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "FRIDCEVRIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDSCHNEITHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE8HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "KESCHNEIDEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "PHAPCIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "TRSCHELSANHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNE336IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "VNSCHNEIDEHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "BRSCHNEI68IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSCHNEIDEIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNCNSEFOX1IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "DEBRESLADEIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "ESSCHNE525IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE2IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "JPSCHNEIDEIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "JPSEFUJIEFIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "LKSCHNE080IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "SESCHNEIDEIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSCHNEI10HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNZSAIERNIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "FRSCHNE042IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "FRNEWLOGS8IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "HKSCHNE614HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "KRSCHNE135HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "KRSCHNEDERHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "PESCHNELECHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "PHSCHNEIDIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "TRSCHENEIDIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AESCHNE506HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CNSCHNE018HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE15IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "EGSCHNE030IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE571IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "GBSCHNELECWHS",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "SGSECFSSINHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CASECFSGEOIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNECHIIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "SGSECFSASIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "IDTCTRICFAIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE15IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE2IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE185IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE717HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE569IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE314IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "FRIDCEVRIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "FRSCHNE474HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "FRNEWLOGS8IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AESCHNEIDEIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "EGSCHNEI87HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "TRSCHNE159HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNELECIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNELECIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNELECIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "AUSCHNELECIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "MXSECFSMANHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "BRSCHNEI68IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNE336IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNECBIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNMECHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNEI64IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNE336IMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNHOPVDR",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNELECHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNEHUIHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSELINCO1HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNELBRHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "SGSCHNSINIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "INSCHNE8HQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "USSCHNEUSAIMP",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    },
+    {
+        "NAME": "",
+        "IsActive?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "bhuvan.m.m@maersk.com",
+        "Last Updated On": "",
+        "Customer Code": "CZSCHNEIDHQ",
+        "Exceptions": "[{\"exceptionCode\":\"Low Container Utilization\",\"description\":\"Light Load happens, which means not all containers can meet CBM min per container size.\"},{\"exceptionCode\":\"Physical Loading Risk\",\"description\":\"Partial cargos physically fit into the containers. Physical risk exists.\"}]"
+    }
+]

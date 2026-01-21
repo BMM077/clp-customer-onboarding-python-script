@@ -1,0 +1,1912 @@
+[
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSSHAHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "BRSECFSBLUHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNE097HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AESECFSLINHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNE301HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "BRSECFSSTEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNE256HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "BRSECFSCAJHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSMERHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSECFSADEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSLVTHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AESECFSFZEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CASECFSTRHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSWUXHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSECFSPERHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSSHBHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSBUSHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSWUHHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSEEEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSFOXHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSMEDHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "EGSCHNEI87HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "EGSECFSCAIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDPTSCHNE8HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSLOWHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSPARHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "HKSECFSHKHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSSSTHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CRSECFSSJHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "COSEBOGCFSHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "JPSECFSFJHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "NZSECFSAUHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "MXSECFSTEPHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "SASECFSSAUHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "KRSECFSIKHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "KESCHNE503HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "THSECFSSTLHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "MXSECFSMEXHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "TWSECFSTAIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "PESECFSLIMHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "JPSECFSOSHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSSMYHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "SGSECFSASIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "MXSECFSMANHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNMECHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSSHPHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "COSECFSCOLHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSCRAHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "COSECFSBOGHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "ARSECFSFLHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE5HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSFAIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "EGSCHNE479HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSMECHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSWCHHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDPTSCHN03HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE002HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDPTSCHN04HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSCSCHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSCMOHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "ZASCHNE376HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE005HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE752HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "DZSECFSALGHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSEINFRA1HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "MXSECFSAPOHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "NGSECFSOGHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "ILSECFSISHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSSWIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSWINHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE112HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNEIDHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSWDRHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSAUTHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNE773HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "VNSCHNE037HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "PHSECFSSCHHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "MYSECFSMYHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNE109HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CLSCHNE498HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE314HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSINDHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSECFSATHHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSXIMHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AESCHNEIDEIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "ARSCHNE093HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNELECIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "BRSCELECIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CASCHNEID1HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CLSCHNE498IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSBLVIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSCHNEMVHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSECFSINDIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSEAVXIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "COSCHNEIDEIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "EGSCHNE085HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDTCTRICFAIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDSCHINDOIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDSCHNEINDIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE569IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE314IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "MXSCHELHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "NZSCHNEILTHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "SASCHNE149HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNE076IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNECBIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNEHOUHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "VNSCHNE036HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "VNSCHNEIHNHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "ZASCHNEI45HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "KRDCQUSCIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNE109IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNE366HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE185IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNHOPVDR",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USCHINODI0HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSSPAIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "EGSCHNEI85HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CLSCHNELECIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNHENANGUAHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSHANNSECHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNXINYAELEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNJIANKELEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "ECSCHNELECHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "FRIDCEVRIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDSCHNEITHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE8HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "KESCHNEIDEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "PHAPCIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "TRSCHELSANHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNE336IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "VNSCHNEIDEHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "BRSCHNEI68IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSCHNEIDEIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNCNSEFOX1IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "DEBRESLADEIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "ESSCHNE525IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE2IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "JPSCHNEIDEIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "JPSEFUJIEFIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "LKSCHNE080IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "SESCHNEIDEIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSCHNEI10HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNZSAIERNIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "FRSCHNE042IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "FRNEWLOGS8IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "HKSCHNE614HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "KRSCHNE135HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "KRSCHNEDERHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "PESCHNELECHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "PHSCHNEIDIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "TRSCHENEIDIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AESCHNE506HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CNSCHNE018HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE15IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "EGSCHNE030IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE571IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "GBSCHNELECWHS",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "SGSECFSSINHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "CASECFSGEOIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNECHIIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "SGSECFSASIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "IDTCTRICFAIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE15IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE2IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE185IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE717HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE569IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "INSCHNE314IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "FRIDCEVRIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "FRSCHNE474HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "FRNEWLOGS8IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AESCHNEIDEIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "EGSCHNEI87HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "TRSCHNE159HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNELECIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNELECIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNELECIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "AUSCHNELECIMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "MXSECFSMANHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "BRSCHNEI68IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNE336IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNECBIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNMECHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNEI64IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNE336IMP",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNHOPVDR",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNELECHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNEHUIHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSELINCO1HQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    },
+    {
+        "NAME": "",
+        "Consignee Code": "USSCHNELBRHQ",
+        "Service Type": "CLP",
+        "IsActive?": "true",
+        "IsEnabled?": "true",
+        "UNIQUE_RULE_IDENTIFIER": "",
+        "Last Updated By": "vikash.singh@maersk.com",
+        "Last Updated On": ""
+    }
+]
